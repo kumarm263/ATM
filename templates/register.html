@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>User Registration</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+
+        <input type="text" name="username" placeholder="Username" required>
+
+        <input type="text" name="user_id" placeholder="User ID" required>
+
+        <input type="text" name="account_number" placeholder="Account Number" required>
+
+        <input type="text" name="ifsc_code" placeholder="IFSC Code" required>
+
+        <input type="password" name="pin" placeholder="PIN" required>
+
+        <input type="number" name="balance" placeholder="Initial Balance" required>
+
+        <label>Upload Fingerprint</label>
+
+        <input type="file" name="fingerprint" required>
+
+        <button type="submit">Register</button>
+
+    </form>
+</div>
+
+</body>
+</html>
